@@ -11,6 +11,12 @@ Forecasting • Promo/Price Uplift • FastAPI • Streamlit • MLOps (CI)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 > **Ringkas:** Proyek portofolio end‑to‑end yang saya bangun untuk menonjolkan peran **AI Engineer & Data Analyst**—mulai dari data pipeline, model peramalan **XGBoost**, estimator **uplift** untuk promo/harga, **API FastAPI**, **dashboard Streamlit** dengan *what‑if*, hingga **GitHub Actions CI**.
+---
+
+## LIVE DEMO HUGINGFACE
+[bernadlein/bernadusboli-smart-retail-intel](https://huggingface.co/spaces/bernadlein/bernadusboli-smart-retail-intel)
+
+---
 
 ---
 
@@ -146,32 +152,24 @@ streamlit run app/app.py               # App di http://localhost:8501
 
 ---
 
-## 🏗️ CI (GitHub Actions)
-Workflow minimal untuk test otomatis berada di `.github/workflows/ci.yml`.
 
 ---
 
-## 🐳 Docker (Opsional)
-```bash
-# Jalankan API & Streamlit via Docker Compose
-docker compose -f infra/docker-compose.yml up --build
-```
-
 ---
 
-## 📝 Lisensi
+## Lisensi
 Kode dirilis di bawah **MIT License**. Data yang digunakan bersifat **sintetis**.
 
 ---
 
-## 👤 Author
+##  Author
 **Bernadus Boli**  
 AI Engineer / Data Analyst  
 LinkedIn & GitHub: _silakan ganti badge/URL sesuai akun Anda_
 
 ---
 
-## 📌 Roadmap Singkat
+##  Roadmap Singkat
 - v0: baseline + XGB + uplift + API + dashboard (rilis ini)
 - v1: monitoring data drift (Evidently) & scheduling Airflow
 - v1.1: recommender sederhana + AB testing simulator
@@ -179,12 +177,6 @@ LinkedIn & GitHub: _silakan ganti badge/URL sesuai akun Anda_
 
 ---
 
-## 🙌 Ucapan Terima Kasih
+##  Ucapan Terima Kasih
 Komunitas open‑source: FastAPI, Streamlit, XGBoost, scikit‑learn, MLflow, dan lainnya.
 
----
-
-### Tips Publish
-- Ganti badge CI dengan repo Anda: `yourname/smart-retail-intel` → `bernandus-boli/smart-retail-intel` (atau username Anda yang benar).
-- Tambahkan screenshots ke `docs/images/` dan sematkan di README.
-- Buat *demo GIF* <10 detik untuk memperkuat tampilan repo.
