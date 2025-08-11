@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+.env.local
+.DS_Store
+
+# MLflow & notebooks
+mlruns/
+notebooks/.ipynb_checkpoints/
+outputs/
+models/
+
+# VSCode & IDE
+.vscode/
+.idea/
+
+# Data
+data/interim/
+data/processed/
+data/external/
+data/tmp/
